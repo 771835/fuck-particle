@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "fuck_particle",
+  "version": "${version}",
+  "name": "fuck_particle",
+  "description": "完全禁用他妈的粒子",
+  "authors": [],
+  "contact": {},
+  "license": "Apache-2.0",
+  "icon": "assets/fuck_particle/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "org._771835.fuck_particle.client.Fuck_particleClient"
+    ],
+    "main": [
+      "org._771835.fuck_particle.Fuck_particle"
+    ]
+  },
+  "mixins": [
+    "fuck_particle.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": ">=1.16"
+  }
+}
